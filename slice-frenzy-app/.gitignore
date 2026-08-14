@@ -39,3 +39,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Generated single-file web build (see scripts/bundle-single-file.js)
+slice-frenzy-web.html
